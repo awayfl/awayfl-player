@@ -1,7 +1,6 @@
 
 import { AVMStage,  registerDebugMethod } from "@awayfl/swf-loader";
 import { DisplayObject } from '@awayjs/scene';
-import { PickGroup } from "@awayjs/view";
 import { SharedObjectDebug as SOavm2 } from "@awayfl/playerglobal";
 import { SharedObjectDebug as SOavm1 } from "@awayfl/avm1";
 
@@ -186,20 +185,10 @@ export class AVMDebug {
 	private _getNodeBounds(node: DisplayObject) {
 		const view = this.player.view;
 
-		let box;
-		const pool = AVMStage.instance && (<any>AVMStage.instance()).pool
-		if (pool) {
-			//@ts-ignore
-			const partition = pool.getNode(node).partition;
-			const picker = PickGroup.getInstance().getBoundsPicker(partition);
-
-			//@ts-ignore
-			box = picker.getBoxBounds(pool.getNode(this.player.root), true, true);
- 
-		} else {
-			//@ts-ignore
-			box = PickGroup.getInstance().getBoundsPicker(node.partition).getBoxBounds(this.player.root);
-		}
+		const root = this.player.root;
+		const box = this.player.pickGroup
+			.getBoundsPicker(root.getNode(node))
+			.getBoxBounds(this.player.rootNode);
 
 		if (!box)
 			return null;
