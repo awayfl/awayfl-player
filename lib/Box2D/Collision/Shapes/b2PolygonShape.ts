@@ -64,8 +64,11 @@ export class b2PolygonShape extends b2Shape {
 	 * It is assumed that the exterior is the the right of each edge.
 	 */
 	public SetAsVector(vertices: Array<b2Vec2>, vertexCount: number = 0): void {
+		// AVM2 Vector.<b2Vec2> stores elements in _buffer
+		const verts: b2Vec2[] = (vertices as any)._buffer || vertices;
+
 		if (vertexCount == 0)
-			vertexCount = vertices.length;
+			vertexCount = verts.length;
 
 		b2Settings.b2Assert(2 <= vertexCount);
 		this.m_vertexCount = vertexCount;
@@ -76,7 +79,7 @@ export class b2PolygonShape extends b2Shape {
 
 		// Copy vertices
 		for (i = 0; i < this.m_vertexCount; i++) {
-			this.m_vertices[i].SetV(vertices[i]);
+			this.m_vertices[i].SetV(verts[i]);
 		}
 
 		// Compute normals. Ensure the edges have non-zero length.
