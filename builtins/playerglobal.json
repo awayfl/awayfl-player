@@ -204,8 +204,8 @@
     "defs": [
       "flash.display:Graphics"
     ],
-    "offset": 11708,
-    "length": 956
+    "offset": 211806,
+    "length": 998
   },
   {
     "name": "flash/display/GradientType",
@@ -2797,5 +2797,85 @@
     ],
     "offset": 199917,
     "length": 1127
+  },
+  {
+    "name": "flash/display/GraphicsShaderFill",
+    "defs": [
+      "flash.display:GraphicsShaderFill"
+    ],
+    "offset": 201044,
+    "length": 636
+  },
+  {
+    "name": "flash/display/Shader",
+    "defs": [
+      "flash.display:Shader"
+    ],
+    "offset": 201680,
+    "length": 948
+  },
+  {
+    "name": "flash/display/ShaderData",
+    "defs": [
+      "flash.display:ShaderData"
+    ],
+    "offset": 202628,
+    "length": 660
+  },
+  {
+    "name": "flash/display/ShaderInput",
+    "defs": [
+      "flash.display:ShaderInput"
+    ],
+    "offset": 203288,
+    "length": 1026
+  },
+  {
+    "name": "flash/display/ShaderJob",
+    "defs": [
+      "flash.display:ShaderJob"
+    ],
+    "offset": 204314,
+    "length": 1474
+  },
+  {
+    "name": "flash/display/ShaderParameter",
+    "defs": [
+      "flash.display:ShaderParameter"
+    ],
+    "offset": 205788,
+    "length": 833
+  },
+  {
+    "name": "flash/display/ShaderParameterType",
+    "defs": [
+      "flash.display:ShaderParameterType"
+    ],
+    "offset": 206621,
+    "length": 1131
+  },
+  {
+    "name": "flash/display/ShaderPrecision",
+    "defs": [
+      "flash.display:ShaderPrecision"
+    ],
+    "offset": 207752,
+    "length": 490
+  },
+  {
+    "name": "flash/events/ShaderEvent",
+    "defs": [
+      "flash.events:ShaderEvent"
+    ],
+    "offset": 208242,
+    "length": 1657
+  },
+  {
+    "name": "flash/filters/ShaderFilter",
+    "defs": [
+      "flash.filters:ShaderFilter"
+    ],
+    "offset": 209899,
+    "length": 1907
   }
 ]
