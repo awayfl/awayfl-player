@@ -204,8 +204,8 @@
     "defs": [
       "flash.display:Graphics"
     ],
-    "offset": 11708,
-    "length": 956
+    "offset": 211806,
+    "length": 998
   },
   {
     "name": "flash/display/GradientType",
