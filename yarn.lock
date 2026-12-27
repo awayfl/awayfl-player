@@ -19,14 +19,14 @@
     xregexp "^4.4.0"
 
 "@awayfl/playerglobal@^0.2.0":
-  version "0.2.476"
-  resolved "https://registry.yarnpkg.com/@awayfl/playerglobal/-/playerglobal-0.2.476.tgz#441a28cc03226e3f806edccb8c55ef6ea6e25a24"
-  integrity sha512-3yBWfe2yhJ4ogOpI147LTzYqUMAUpRqsYsrHSB1IjUaCgEwWmJXUNVtpy24VF1usjufXEh9Q/PNAdhuKfDD6Vg==
+  version "0.2.477"
+  resolved "https://registry.yarnpkg.com/@awayfl/playerglobal/-/playerglobal-0.2.477.tgz#41c5a1d0094179fd8b0eb5988a3002a90273bacb"
+  integrity sha512-216YdRudl59W8MHlLRCrdObaC5oMgGUsB3K1AIyNr5S86RpVN12Gt54nwkHCxmZcQGbYvhd+XZk7pmtU8aGI/g==
 
 "@awayfl/swf-loader@^0.4.0":
-  version "0.4.140"
-  resolved "https://registry.yarnpkg.com/@awayfl/swf-loader/-/swf-loader-0.4.140.tgz#ffa04ef240ceb163d72c154e7bddc8c7f6fa23cf"
-  integrity sha512-lYjN9j5iyzvEMI6xZTSy8Hm0SYzUxwsK46MMt5BEhGzr7LdiwBgFKzsufwxNykqhG2xzdOmWCfL0NwoxQQAK9Q==
+  version "0.4.141"
+  resolved "https://registry.yarnpkg.com/@awayfl/swf-loader/-/swf-loader-0.4.141.tgz#6ee8e899e8ebd5d609b37c5786f0f67cd2b10b98"
+  integrity sha512-3P5FuqybHpw+l/PCxnDMQzzzQhu4lMwHGZRgmLhBcrQ61LVyC9+HKrIwCOc1xzzbSUcLbPjs2JaYY34uxrLz8g==
 
 "@awayjs/core@^0.9.0":
   version "0.9.68"
@@ -52,16 +52,16 @@
   integrity sha512-HkPx+W0vw0s1g5/AJH/pvh4S8dxpRORNf9JfisrceVCvrsqDVM4+bkc6fpD856FItldMzTmC6hwhJQ3p9SS1fg==
 
 "@awayjs/scene@^0.13.0":
-  version "0.13.341"
-  resolved "https://registry.yarnpkg.com/@awayjs/scene/-/scene-0.13.341.tgz#b9a670388e9a64e50724b4397f5f8c59c6ca3752"
-  integrity sha512-XfdQT4cYGcJrF4I2aTUbT70dqI176EwSgpRnXVMpGXkSXeInNRmlW8indaCSOHendU0vaC80y0pRhfqQ2xRbJg==
+  version "0.13.342"
+  resolved "https://registry.yarnpkg.com/@awayjs/scene/-/scene-0.13.342.tgz#83cdf3e49b0847bbc12bd6577040755530a007ff"
+  integrity sha512-3E4qH4RItKlEHhSKinpEnHi9skMtpMjWvrvxhe9t4ZgnsnXE1BrWs7a/PIGSoh59Wd9ERtMKBQREAmRqMwtGPg==
   dependencies:
     node-html-parser "^1.4.5"
 
 "@awayjs/stage@^0.11.0":
-  version "0.11.180"
-  resolved "https://registry.yarnpkg.com/@awayjs/stage/-/stage-0.11.180.tgz#05d76bd88750409469b53bf9af7458cbc90ac9b2"
-  integrity sha512-Kdn8Ba2PgaNRXLe1cO5TGi3DpTfCxRzwYZgMbmLBujK6Kt+tTSUrrsL6TEbFlbRn9uflztgdZbnK/WIEbT8rqg==
+  version "0.11.181"
+  resolved "https://registry.yarnpkg.com/@awayjs/stage/-/stage-0.11.181.tgz#5a5706cc8e62a4d990bc28384069d1c35ba0dc86"
+  integrity sha512-reoT7u9HY3Bdvdkj3YdjnuYYEU1R/rzJHBAjxLk4dbnMC7i0MpmeWqYyI2pV7Me1L7/m49iWJ5u1EIddHo4OEw==
 
 "@awayjs/view@^0.6.0":
   version "0.6.106"
@@ -563,18 +563,18 @@ ajv-formats@^3.0.1:
     ajv "^8.0.0"
 
 ajv-keywords@^5.1.0:
-  version "5.1.0"
-  resolved "https://registry.yarnpkg.com/ajv-keywords/-/ajv-keywords-5.1.0.tgz#69d4d385a4733cdbeab44964a1170a88f87f0e16"
-  integrity sha512-YCS/JNFAUyr5vAuhk1DWm1CBxRHW9LbJ2ozWeemrIqpbsqKjHVxYPyi5GC0rjZIT5JxJ3virVTS8wk4i/Z+krw==
+  version "5.2.0"
+  resolved "https://registry.yarnpkg.com/ajv-keywords/-/ajv-keywords-5.2.0.tgz#4e48967fd3041f9dd29ceac659597f01b6a30c4c"
+  integrity sha512-dfljBsGviY8smyQhnwG2g+uvBUKffen07BOEnNG9LC4SbhmTphazg/7Yyrxc87Mm8OzwYWr8uRmJwUX2WgNp9Q==
   dependencies:
     fast-deep-equal "^3.1.3"
 
 ajv@^8.0.0, ajv@^8.20.0:
-  version "8.20.0"
-  resolved "https://registry.yarnpkg.com/ajv/-/ajv-8.20.0.tgz#304b3636add88ba7d936760dd50ece006dea95f9"
-  integrity sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==
+  version "8.21.0"
+  resolved "https://registry.yarnpkg.com/ajv/-/ajv-8.21.0.tgz#05db1e02490dee4a3c456ae5da516268010e5e85"
+  integrity sha512-Eyl0v5TPG03C86vR1zCZ0FWzVkgnLBKhjRcw9UgatB4nKgQtjdyJkfz2ZZtELcr8Mi/8hYgaHs8dDN5vRkwgTA==
   dependencies:
-    fast-deep-equal "^3.1.3"
+    fast-deep-equal "^3.1.5"
     fast-uri "^3.0.1"
     json-schema-traverse "^1.0.0"
     require-from-string "^2.0.2"
@@ -1048,9 +1048,9 @@ ee-first@1.1.1:
   integrity sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==
 
 electron-to-chromium@^1.5.513:
-  version "1.5.514"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.514.tgz#78cbd76cbd3086115a15d9f0ead9e6ba5397b648"
-  integrity sha512-RXFaN3odEsS5dAlmZ2k3HJ506RnVpTNBDobgViNgEQ5oz2OFAgOvB1DNgbdz/uff65MD5ngGKF8s3m3anj9uSw==
+  version "1.5.515"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.515.tgz#a8f02079137e1e184f92d3d38edfe495ce67a48c"
+  integrity sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==
 
 encodeurl@~2.0.0:
   version "2.0.3"
@@ -1179,10 +1179,10 @@ express@^4.17.3:
     utils-merge "1.0.1"
     vary "~1.1.2"
 
-fast-deep-equal@^3.1.3:
-  version "3.1.3"
-  resolved "https://registry.yarnpkg.com/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz#3a7d56b559d6cbc3eb512325244e619a65c6c525"
-  integrity sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==
+fast-deep-equal@^3.1.3, fast-deep-equal@^3.1.5:
+  version "3.1.5"
+  resolved "https://registry.yarnpkg.com/fast-deep-equal/-/fast-deep-equal-3.1.5.tgz#f6c0eacb056bf6389a851a1a5cb8ea7a2e82f763"
+  integrity sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==
 
 fast-glob@^3.2.11, fast-glob@^3.3.0:
   version "3.3.3"
@@ -1429,9 +1429,9 @@ hpack.js@^2.1.6:
     wbuf "^1.1.0"
 
 html-entities@^2.3.2:
-  version "2.6.1"
-  resolved "https://registry.yarnpkg.com/html-entities/-/html-entities-2.6.1.tgz#ea680cb5ebac98436b3f6c4ddd87fe9cfa056314"
-  integrity sha512-mmxyZh6DfbtWaS80qiA4FmM74U9SxM72m/MYy27Dz4B/VL2vQ+vIf732aolGGUAlkFlz+yG5YGueGwObLRI06w==
+  version "2.6.2"
+  resolved "https://registry.yarnpkg.com/html-entities/-/html-entities-2.6.2.tgz#db689f2a71f317e32a945664d66064f85b69a8a9"
+  integrity sha512-1SrFITco95W+v2/sYvJB771+oz4RkKbLBP3AMXV/V/dTVXXop8IzNlB3H//N/4vKIuiFlvTwdfsn5QZMlhmrfQ==
 
 html-minifier-terser@^6.0.2:
   version "6.1.0"
@@ -1894,9 +1894,9 @@ no-case@^3.0.4:
     tslib "^2.0.3"
 
 node-forge@^1:
-  version "1.4.5"
-  resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.4.5.tgz#eb38b8b5966aed9d9f37a27096b53418029060be"
-  integrity sha512-z5BfO63F15VDXH2JaidFCClCyILPNIKoy1IewBTLXecAmQGNsSGbepQR+jOpam3QXvs94vj1VP6j6i4QtOojmA==
+  version "1.4.6"
+  resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.4.6.tgz#592be0470b1edc124c1a06c81d6473c03fd51754"
+  integrity sha512-TfSckJ2cQVc0278DYavJwgd0CZPs7RJQa+2C4djhAgfkw7WFUnSN6XxappCOylq55VBJKKI+7sHM5IdolkXjDg==
 
 node-html-parser@^1.4.5:
   version "1.4.9"
@@ -2813,9 +2813,9 @@ webpack-sources@^3.8.0:
   integrity sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==
 
 webpack@^5.76.2:
-  version "5.114.3"
-  resolved "https://registry.yarnpkg.com/webpack/-/webpack-5.114.3.tgz#4d474aebfd819efc77b3d707b317b13f5261c9c3"
-  integrity sha512-ydyrUjY9m0h30gKmcOnVf92RpOWejh+e+t81HrPlTIKgRNsh3pxr2HKTaq0aNQkVjakHYpLxL2KwvH27V2fNhQ==
+  version "5.114.4"
+  resolved "https://registry.yarnpkg.com/webpack/-/webpack-5.114.4.tgz#713d158dbc70e0bd4baa9fa1ccd1e344b546f863"
+  integrity sha512-GxrIRtYblZdYnP29h0N/WMG10+2E4vqrsEJV60VPKFitXF4xfUlFF4I9KZviOe1YzNHrIME4Q2N8tIfcCAWw4g==
   dependencies:
     "@types/estree" "^1.0.8"
     "@types/json-schema" "^7.0.15"
