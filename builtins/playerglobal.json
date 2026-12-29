@@ -204,7 +204,7 @@
     "defs": [
       "flash.display:Graphics"
     ],
-    "offset": 211806,
+    "offset": 11708,
     "length": 998
   },
   {
@@ -212,7 +212,7 @@
     "defs": [
       "flash.display:GradientType"
     ],
-    "offset": 12664,
+    "offset": 12706,
     "length": 239
   },
   {
@@ -220,7 +220,7 @@
     "defs": [
       "flash.display:GraphicsBitmapFill"
     ],
-    "offset": 12903,
+    "offset": 12945,
     "length": 346
   },
   {
@@ -228,7 +228,7 @@
     "defs": [
       "flash.display:GraphicsEndFill"
     ],
-    "offset": 13249,
+    "offset": 13291,
     "length": 215
   },
   {
@@ -236,7 +236,7 @@
     "defs": [
       "flash.display:GraphicsGradientFill"
     ],
-    "offset": 13464,
+    "offset": 13506,
     "length": 697
   },
   {
@@ -244,7 +244,7 @@
     "defs": [
       "flash.display:GraphicsPath"
     ],
-    "offset": 14161,
+    "offset": 14203,
     "length": 1258
   },
   {
@@ -252,7 +252,7 @@
     "defs": [
       "flash.display:GraphicsPathCommand"
     ],
-    "offset": 15419,
+    "offset": 15461,
     "length": 368
   },
   {
@@ -260,7 +260,7 @@
     "defs": [
       "flash.display:GraphicsPathWinding"
     ],
-    "offset": 15787,
+    "offset": 15829,
     "length": 259
   },
   {
@@ -268,7 +268,7 @@
     "defs": [
       "flash.display:GraphicsSolidFill"
     ],
-    "offset": 16046,
+    "offset": 16088,
     "length": 283
   },
   {
@@ -276,7 +276,7 @@
     "defs": [
       "flash.display:GraphicsStroke"
     ],
-    "offset": 16329,
+    "offset": 16371,
     "length": 1542
   },
   {
@@ -284,7 +284,7 @@
     "defs": [
       "flash.display:GraphicsTrianglePath"
     ],
-    "offset": 17871,
+    "offset": 17913,
     "length": 680
   },
   {
@@ -292,7 +292,7 @@
     "defs": [
       "flash.display:IBitmapDrawable"
     ],
-    "offset": 18551,
+    "offset": 18593,
     "length": 105
   },
   {
@@ -300,7 +300,7 @@
     "defs": [
       "flash.display:IDrawCommand"
     ],
-    "offset": 18656,
+    "offset": 18698,
     "length": 102
   },
   {
@@ -308,7 +308,7 @@
     "defs": [
       "flash.display:IGraphicsData"
     ],
-    "offset": 18758,
+    "offset": 18800,
     "length": 103
   },
   {
@@ -316,7 +316,7 @@
     "defs": [
       "flash.display:IGraphicsFill"
     ],
-    "offset": 18861,
+    "offset": 18903,
     "length": 103
   },
   {
@@ -324,7 +324,7 @@
     "defs": [
       "flash.display:IGraphicsPath"
     ],
-    "offset": 18964,
+    "offset": 19006,
     "length": 103
   },
   {
@@ -332,7 +332,7 @@
     "defs": [
       "flash.display:IGraphicsStroke"
     ],
-    "offset": 19067,
+    "offset": 19109,
     "length": 105
   },
   {
@@ -340,7 +340,7 @@
     "defs": [
       "flash.display:InteractiveObject"
     ],
-    "offset": 19172,
+    "offset": 19214,
     "length": 764
   },
   {
@@ -348,7 +348,7 @@
     "defs": [
       "flash.display:InterpolationMethod"
     ],
-    "offset": 19936,
+    "offset": 19978,
     "length": 254
   },
   {
@@ -356,7 +356,7 @@
     "defs": [
       "flash.display:JointStyle"
     ],
-    "offset": 20190,
+    "offset": 20232,
     "length": 258
   },
   {
@@ -364,7 +364,7 @@
     "defs": [
       "flash.display:JPEGEncoderOptions"
     ],
-    "offset": 20448,
+    "offset": 20490,
     "length": 216
   },
   {
@@ -372,7 +372,7 @@
     "defs": [
       "flash.display:JPEGXREncoderOptions"
     ],
-    "offset": 20664,
+    "offset": 20706,
     "length": 295
   },
   {
@@ -380,7 +380,7 @@
     "defs": [
       "flash.display:LineScaleMode"
     ],
-    "offset": 20959,
+    "offset": 21001,
     "length": 307
   },
   {
@@ -388,7 +388,7 @@
     "defs": [
       "flash.display:Loader"
     ],
-    "offset": 21266,
+    "offset": 21308,
     "length": 756
   },
   {
@@ -396,7 +396,7 @@
     "defs": [
       "flash.display:LoaderInfo"
     ],
-    "offset": 22022,
+    "offset": 22064,
     "length": 992
   },
   {
@@ -404,7 +404,7 @@
     "defs": [
       "flash.display:MorphShape"
     ],
-    "offset": 23014,
+    "offset": 23056,
     "length": 263
   },
   {
@@ -412,7 +412,7 @@
     "defs": [
       "flash.display:MovieClip"
     ],
-    "offset": 23277,
+    "offset": 23319,
     "length": 845
   },
   {
@@ -420,7 +420,7 @@
     "defs": [
       "flash.display:NativeMenu"
     ],
-    "offset": 24122,
+    "offset": 24164,
     "length": 226
   },
   {
@@ -428,7 +428,7 @@
     "defs": [
       "flash.display:NativeMenuItem"
     ],
-    "offset": 24348,
+    "offset": 24390,
     "length": 285
   },
   {
@@ -436,7 +436,7 @@
     "defs": [
       "flash.display:PixelSnapping"
     ],
-    "offset": 24633,
+    "offset": 24675,
     "length": 264
   },
   {
@@ -444,7 +444,7 @@
     "defs": [
       "flash.display:PNGEncoderOptions"
     ],
-    "offset": 24897,
+    "offset": 24939,
     "length": 224
   },
   {
@@ -452,7 +452,7 @@
     "defs": [
       "flash.display:Scene"
     ],
-    "offset": 25121,
+    "offset": 25163,
     "length": 255
   },
   {
@@ -460,7 +460,7 @@
     "defs": [
       "flash.display:Shape"
     ],
-    "offset": 25376,
+    "offset": 25418,
     "length": 266
   },
   {
@@ -468,7 +468,7 @@
     "defs": [
       "flash.display:SimpleButton"
     ],
-    "offset": 25642,
+    "offset": 25684,
     "length": 596
   },
   {
@@ -476,7 +476,7 @@
     "defs": [
       "flash.display:SpreadMethod"
     ],
-    "offset": 26238,
+    "offset": 26280,
     "length": 264
   },
   {
@@ -484,7 +484,7 @@
     "defs": [
       "flash.display:Sprite"
     ],
-    "offset": 26502,
+    "offset": 26544,
     "length": 670
   },
   {
@@ -492,7 +492,7 @@
     "defs": [
       "flash.display:Stage"
     ],
-    "offset": 27172,
+    "offset": 27214,
     "length": 2409
   },
   {
@@ -500,7 +500,7 @@
     "defs": [
       "flash.display:Stage3D"
     ],
-    "offset": 29581,
+    "offset": 29623,
     "length": 1380
   },
   {
@@ -508,7 +508,7 @@
     "defs": [
       "flash.display:StageAlign"
     ],
-    "offset": 30961,
+    "offset": 31003,
     "length": 383
   },
   {
@@ -516,7 +516,7 @@
     "defs": [
       "flash.display:StageDisplayState"
     ],
-    "offset": 31344,
+    "offset": 31386,
     "length": 319
   },
   {
@@ -524,7 +524,7 @@
     "defs": [
       "flash.display:StageQuality"
     ],
-    "offset": 31663,
+    "offset": 31705,
     "length": 429
   },
   {
@@ -532,7 +532,7 @@
     "defs": [
       "flash.display:StageScaleMode"
     ],
-    "offset": 32092,
+    "offset": 32134,
     "length": 317
   },
   {
@@ -540,7 +540,7 @@
     "defs": [
       "flash.display:SWFVersion"
     ],
-    "offset": 32409,
+    "offset": 32451,
     "length": 454
   },
   {
@@ -548,7 +548,7 @@
     "defs": [
       "flash.display:TriangleCulling"
     ],
-    "offset": 32863,
+    "offset": 32905,
     "length": 278
   },
   {
@@ -556,7 +556,7 @@
     "defs": [
       "flash.external:ExternalInterface"
     ],
-    "offset": 33141,
+    "offset": 33183,
     "length": 380
   },
   {
@@ -564,7 +564,7 @@
     "defs": [
       "flash.events:AccelerometerEvent"
     ],
-    "offset": 33521,
+    "offset": 33563,
     "length": 817
   },
   {
@@ -572,7 +572,7 @@
     "defs": [
       "flash.events:ActivityEvent"
     ],
-    "offset": 34338,
+    "offset": 34380,
     "length": 505
   },
   {
@@ -580,7 +580,7 @@
     "defs": [
       "flash.events:AsyncErrorEvent"
     ],
-    "offset": 34843,
+    "offset": 34885,
     "length": 398
   },
   {
@@ -588,7 +588,7 @@
     "defs": [
       "flash.events:ContextMenuEvent"
     ],
-    "offset": 35241,
+    "offset": 35283,
     "length": 829
   },
   {
@@ -596,7 +596,7 @@
     "defs": [
       "flash.events:DataEvent"
     ],
-    "offset": 36070,
+    "offset": 36112,
     "length": 546
   },
   {
@@ -604,7 +604,7 @@
     "defs": [
       "flash.events:ErrorEvent"
     ],
-    "offset": 36616,
+    "offset": 36658,
     "length": 388
   },
   {
@@ -612,7 +612,7 @@
     "defs": [
       "flash.events:Event"
     ],
-    "offset": 37004,
+    "offset": 37046,
     "length": 2036
   },
   {
@@ -620,7 +620,7 @@
     "defs": [
       "flash.events:EventDispatcher"
     ],
-    "offset": 39040,
+    "offset": 39082,
     "length": 463
   },
   {
@@ -628,7 +628,7 @@
     "defs": [
       "flash.events:EventPhase"
     ],
-    "offset": 39503,
+    "offset": 39545,
     "length": 262
   },
   {
@@ -636,7 +636,7 @@
     "defs": [
       "flash.events:FocusEvent"
     ],
-    "offset": 39765,
+    "offset": 39807,
     "length": 980
   },
   {
@@ -644,7 +644,7 @@
     "defs": [
       "flash.events:FullScreenEvent"
     ],
-    "offset": 40745,
+    "offset": 40787,
     "length": 643
   },
   {
@@ -652,7 +652,7 @@
     "defs": [
       "flash.events:GameInputEvent"
     ],
-    "offset": 41388,
+    "offset": 41430,
     "length": 390
   },
   {
@@ -660,7 +660,7 @@
     "defs": [
       "flash.events:GeolocationEvent"
     ],
-    "offset": 41778,
+    "offset": 41820,
     "length": 1137
   },
   {
@@ -668,7 +668,7 @@
     "defs": [
       "flash.events:GestureEvent"
     ],
-    "offset": 42915,
+    "offset": 42957,
     "length": 669
   },
   {
@@ -676,7 +676,7 @@
     "defs": [
       "flash.events:GesturePhase"
     ],
-    "offset": 43584,
+    "offset": 43626,
     "length": 281
   },
   {
@@ -684,7 +684,7 @@
     "defs": [
       "flash.events:HTTPStatusEvent"
     ],
-    "offset": 43865,
+    "offset": 43907,
     "length": 457
   },
   {
@@ -692,7 +692,7 @@
     "defs": [
       "flash.events:IEventDispatcher"
     ],
-    "offset": 44322,
+    "offset": 44364,
     "length": 353
   },
   {
@@ -700,7 +700,7 @@
     "defs": [
       "flash.events:IMEEvent"
     ],
-    "offset": 44675,
+    "offset": 44717,
     "length": 632
   },
   {
@@ -708,7 +708,7 @@
     "defs": [
       "flash.events:IOErrorEvent"
     ],
-    "offset": 45307,
+    "offset": 45349,
     "length": 495
   },
   {
@@ -716,7 +716,7 @@
     "defs": [
       "flash.events:KeyboardEvent"
     ],
-    "offset": 45802,
+    "offset": 45844,
     "length": 617
   },
   {
@@ -724,7 +724,7 @@
     "defs": [
       "flash.events:MouseEvent"
     ],
-    "offset": 46419,
+    "offset": 46461,
     "length": 1503
   },
   {
@@ -732,7 +732,7 @@
     "defs": [
       "flash.events:NetDataEvent"
     ],
-    "offset": 47922,
+    "offset": 47964,
     "length": 565
   },
   {
@@ -740,7 +740,7 @@
     "defs": [
       "flash.events:NetFilterEvent"
     ],
-    "offset": 48487,
+    "offset": 48529,
     "length": 454
   },
   {
@@ -748,7 +748,7 @@
     "defs": [
       "flash.events:NetMonitorEvent"
     ],
-    "offset": 48941,
+    "offset": 48983,
     "length": 516
   },
   {
@@ -756,7 +756,7 @@
     "defs": [
       "flash.events:NetStatusEvent"
     ],
-    "offset": 49457,
+    "offset": 49499,
     "length": 385
   },
   {
@@ -764,7 +764,7 @@
     "defs": [
       "flash.events:OutputProgressEvent"
     ],
-    "offset": 49842,
+    "offset": 49884,
     "length": 638
   },
   {
@@ -772,7 +772,7 @@
     "defs": [
       "flash.events:PressAndTapGestureEvent"
     ],
-    "offset": 50480,
+    "offset": 50522,
     "length": 944
   },
   {
@@ -780,7 +780,7 @@
     "defs": [
       "flash.events:ProgressEvent"
     ],
-    "offset": 51424,
+    "offset": 51466,
     "length": 460
   },
   {
@@ -788,15 +788,15 @@
     "defs": [
       "flash.events:SampleDataEvent"
     ],
-    "offset": 51884,
-    "length": 639
+    "offset": 51926,
+    "length": 1403
   },
   {
     "name": "flash/events/SecurityErrorEvent",
     "defs": [
       "flash.events:SecurityErrorEvent"
     ],
-    "offset": 52523,
+    "offset": 53329,
     "length": 511
   },
   {
@@ -804,7 +804,7 @@
     "defs": [
       "flash.events:SoftKeyboardEvent"
     ],
-    "offset": 53034,
+    "offset": 53840,
     "length": 793
   },
   {
@@ -812,7 +812,7 @@
     "defs": [
       "flash.events:SoftKeyboardTrigger"
     ],
-    "offset": 53827,
+    "offset": 54633,
     "length": 287
   },
   {
@@ -820,7 +820,7 @@
     "defs": [
       "flash.events:StageVideoAvailabilityEvent"
     ],
-    "offset": 54114,
+    "offset": 54920,
     "length": 377
   },
   {
@@ -828,7 +828,7 @@
     "defs": [
       "flash.events:StageVideoEvent"
     ],
-    "offset": 54491,
+    "offset": 55297,
     "length": 535
   },
   {
@@ -836,7 +836,7 @@
     "defs": [
       "flash.events:StatusEvent"
     ],
-    "offset": 55026,
+    "offset": 55832,
     "length": 366
   },
   {
@@ -844,7 +844,7 @@
     "defs": [
       "flash.events:SyncEvent"
     ],
-    "offset": 55392,
+    "offset": 56198,
     "length": 466
   },
   {
@@ -852,7 +852,7 @@
     "defs": [
       "flash.events:TextEvent"
     ],
-    "offset": 55858,
+    "offset": 56664,
     "length": 381
   },
   {
@@ -860,7 +860,7 @@
     "defs": [
       "flash.events:ThrottleEvent"
     ],
-    "offset": 56239,
+    "offset": 57045,
     "length": 553
   },
   {
@@ -868,7 +868,7 @@
     "defs": [
       "flash.events:ThrottleType"
     ],
-    "offset": 56792,
+    "offset": 57598,
     "length": 268
   },
   {
@@ -876,7 +876,7 @@
     "defs": [
       "flash.events:TimerEvent"
     ],
-    "offset": 57060,
+    "offset": 57866,
     "length": 389
   },
   {
@@ -884,7 +884,7 @@
     "defs": [
       "flash.events:TouchEvent"
     ],
-    "offset": 57449,
+    "offset": 58255,
     "length": 1501
   },
   {
@@ -892,7 +892,7 @@
     "defs": [
       "flash.events:TransformGestureEvent"
     ],
-    "offset": 58950,
+    "offset": 59756,
     "length": 1154
   },
   {
@@ -900,7 +900,7 @@
     "defs": [
       "flash.events:UncaughtErrorEvent"
     ],
-    "offset": 60104,
+    "offset": 60910,
     "length": 525
   },
   {
@@ -908,7 +908,7 @@
     "defs": [
       "flash.events:UncaughtErrorEvents"
     ],
-    "offset": 60629,
+    "offset": 61435,
     "length": 236
   },
   {
@@ -916,7 +916,7 @@
     "defs": [
       "flash.events:VideoEvent"
     ],
-    "offset": 60865,
+    "offset": 61671,
     "length": 461
   },
   {
@@ -924,7 +924,7 @@
     "defs": [
       "flash.geom:ColorTransform"
     ],
-    "offset": 61326,
+    "offset": 62132,
     "length": 586
   },
   {
@@ -932,7 +932,7 @@
     "defs": [
       "flash.geom:Matrix"
     ],
-    "offset": 61912,
+    "offset": 62718,
     "length": 814
   },
   {
@@ -940,7 +940,7 @@
     "defs": [
       "flash.geom:Matrix3D"
     ],
-    "offset": 62726,
+    "offset": 63532,
     "length": 1092
   },
   {
@@ -948,7 +948,7 @@
     "defs": [
       "flash.geom:Orientation3D"
     ],
-    "offset": 63818,
+    "offset": 64624,
     "length": 290
   },
   {
@@ -956,7 +956,7 @@
     "defs": [
       "flash.geom:PerspectiveProjection"
     ],
-    "offset": 64108,
+    "offset": 64914,
     "length": 375
   },
   {
@@ -964,7 +964,7 @@
     "defs": [
       "flash.geom:Point"
     ],
-    "offset": 64483,
+    "offset": 65289,
     "length": 516
   },
   {
@@ -972,7 +972,7 @@
     "defs": [
       "flash.geom:Rectangle"
     ],
-    "offset": 64999,
+    "offset": 65805,
     "length": 889
   },
   {
@@ -980,7 +980,7 @@
     "defs": [
       "flash.geom:Transform"
     ],
-    "offset": 65888,
+    "offset": 66694,
     "length": 553
   },
   {
@@ -988,7 +988,7 @@
     "defs": [
       "flash.geom:Utils3D"
     ],
-    "offset": 66441,
+    "offset": 67247,
     "length": 342
   },
   {
@@ -996,7 +996,7 @@
     "defs": [
       "flash.geom:Vector3D"
     ],
-    "offset": 66783,
+    "offset": 67589,
     "length": 830
   },
   {
@@ -1004,7 +1004,7 @@
     "defs": [
       "flash.filters:BevelFilter"
     ],
-    "offset": 67613,
+    "offset": 68419,
     "length": 685
   },
   {
@@ -1012,7 +1012,7 @@
     "defs": [
       "flash.filters:BitmapFilter"
     ],
-    "offset": 68298,
+    "offset": 69104,
     "length": 209
   },
   {
@@ -1020,7 +1020,7 @@
     "defs": [
       "flash.filters:BitmapFilterQuality"
     ],
-    "offset": 68507,
+    "offset": 69313,
     "length": 256
   },
   {
@@ -1028,7 +1028,7 @@
     "defs": [
       "flash.filters:BitmapFilterType"
     ],
-    "offset": 68763,
+    "offset": 69569,
     "length": 268
   },
   {
@@ -1036,7 +1036,7 @@
     "defs": [
       "flash.filters:BlurFilter"
     ],
-    "offset": 69031,
+    "offset": 69837,
     "length": 342
   },
   {
@@ -1044,7 +1044,7 @@
     "defs": [
       "flash.filters:ColorMatrixFilter"
     ],
-    "offset": 69373,
+    "offset": 70179,
     "length": 294
   },
   {
@@ -1052,7 +1052,7 @@
     "defs": [
       "flash.filters:ConvolutionFilter"
     ],
-    "offset": 69667,
+    "offset": 70473,
     "length": 570
   },
   {
@@ -1060,7 +1060,7 @@
     "defs": [
       "flash.filters:DisplacementMapFilter"
     ],
-    "offset": 70237,
+    "offset": 71043,
     "length": 632
   },
   {
@@ -1068,7 +1068,7 @@
     "defs": [
       "flash.filters:DisplacementMapFilterMode"
     ],
-    "offset": 70869,
+    "offset": 71675,
     "length": 315
   },
   {
@@ -1076,7 +1076,7 @@
     "defs": [
       "flash.filters:DropShadowFilter"
     ],
-    "offset": 71184,
+    "offset": 71990,
     "length": 627
   },
   {
@@ -1084,7 +1084,7 @@
     "defs": [
       "flash.filters:GlowFilter"
     ],
-    "offset": 71811,
+    "offset": 72617,
     "length": 517
   },
   {
@@ -1092,7 +1092,7 @@
     "defs": [
       "flash.filters:GradientBevelFilter"
     ],
-    "offset": 72328,
+    "offset": 73134,
     "length": 649
   },
   {
@@ -1100,7 +1100,7 @@
     "defs": [
       "flash.filters:GradientGlowFilter"
     ],
-    "offset": 72977,
+    "offset": 73783,
     "length": 646
   },
   {
@@ -1108,7 +1108,7 @@
     "defs": [
       "flash.globalization:Collator"
     ],
-    "offset": 73623,
+    "offset": 74429,
     "length": 692
   },
   {
@@ -1116,7 +1116,7 @@
     "defs": [
       "flash.globalization:CollatorMode"
     ],
-    "offset": 74315,
+    "offset": 75121,
     "length": 257
   },
   {
@@ -1124,7 +1124,7 @@
     "defs": [
       "flash.globalization:CurrencyFormatter"
     ],
-    "offset": 74572,
+    "offset": 75378,
     "length": 1104
   },
   {
@@ -1132,7 +1132,7 @@
     "defs": [
       "flash.globalization:CurrencyParseResult"
     ],
-    "offset": 75676,
+    "offset": 76482,
     "length": 350
   },
   {
@@ -1140,7 +1140,7 @@
     "defs": [
       "flash.globalization:DateTimeFormatter"
     ],
-    "offset": 76026,
+    "offset": 76832,
     "length": 830
   },
   {
@@ -1148,7 +1148,7 @@
     "defs": [
       "flash.globalization:DateTimeNameContext"
     ],
-    "offset": 76856,
+    "offset": 77662,
     "length": 273
   },
   {
@@ -1156,7 +1156,7 @@
     "defs": [
       "flash.globalization:DateTimeNameStyle"
     ],
-    "offset": 77129,
+    "offset": 77935,
     "length": 330
   },
   {
@@ -1164,7 +1164,7 @@
     "defs": [
       "flash.globalization:DateTimeStyle"
     ],
-    "offset": 77459,
+    "offset": 78265,
     "length": 330
   },
   {
@@ -1172,7 +1172,7 @@
     "defs": [
       "flash.globalization:LastOperationStatus"
     ],
-    "offset": 77789,
+    "offset": 78595,
     "length": 1104
   },
   {
@@ -1180,7 +1180,7 @@
     "defs": [
       "flash.globalization:LocaleID"
     ],
-    "offset": 78893,
+    "offset": 79699,
     "length": 560
   },
   {
@@ -1188,7 +1188,7 @@
     "defs": [
       "flash.globalization:NationalDigitsType"
     ],
-    "offset": 79453,
+    "offset": 80259,
     "length": 1055
   },
   {
@@ -1196,7 +1196,7 @@
     "defs": [
       "flash.globalization:NumberFormatter"
     ],
-    "offset": 80508,
+    "offset": 81314,
     "length": 946
   },
   {
@@ -1204,7 +1204,7 @@
     "defs": [
       "flash.globalization:NumberParseResult"
     ],
-    "offset": 81454,
+    "offset": 82260,
     "length": 367
   },
   {
@@ -1212,7 +1212,7 @@
     "defs": [
       "flash.globalization:StringTools"
     ],
-    "offset": 81821,
+    "offset": 82627,
     "length": 460
   },
   {
@@ -1220,7 +1220,7 @@
     "defs": [
       "flash.media:AudioDecoder"
     ],
-    "offset": 82281,
+    "offset": 83087,
     "length": 448
   },
   {
@@ -1228,7 +1228,7 @@
     "defs": [
       "flash.media:Camera"
     ],
-    "offset": 82729,
+    "offset": 83535,
     "length": 1009
   },
   {
@@ -1236,7 +1236,7 @@
     "defs": [
       "flash.media:H264Level"
     ],
-    "offset": 83738,
+    "offset": 84544,
     "length": 613
   },
   {
@@ -1244,7 +1244,7 @@
     "defs": [
       "flash.media:H264Profile"
     ],
-    "offset": 84351,
+    "offset": 85157,
     "length": 233
   },
   {
@@ -1252,7 +1252,7 @@
     "defs": [
       "flash.media:H264VideoStreamSettings"
     ],
-    "offset": 84584,
+    "offset": 85390,
     "length": 1137
   },
   {
@@ -1260,7 +1260,7 @@
     "defs": [
       "flash.media:ID3Info"
     ],
-    "offset": 85721,
+    "offset": 86527,
     "length": 300
   },
   {
@@ -1268,7 +1268,7 @@
     "defs": [
       "flash.media:Microphone"
     ],
-    "offset": 86021,
+    "offset": 86827,
     "length": 986
   },
   {
@@ -1276,7 +1276,7 @@
     "defs": [
       "flash.media:MicrophoneEnhancedMode"
     ],
-    "offset": 87007,
+    "offset": 87813,
     "length": 367
   },
   {
@@ -1284,7 +1284,7 @@
     "defs": [
       "flash.media:MicrophoneEnhancedOptions"
     ],
-    "offset": 87374,
+    "offset": 88180,
     "length": 604
   },
   {
@@ -1292,7 +1292,7 @@
     "defs": [
       "flash.media:Sound"
     ],
-    "offset": 87978,
+    "offset": 88784,
     "length": 726
   },
   {
@@ -1300,7 +1300,7 @@
     "defs": [
       "flash.media:SoundChannel"
     ],
-    "offset": 88704,
+    "offset": 89510,
     "length": 390
   },
   {
@@ -1308,7 +1308,7 @@
     "defs": [
       "flash.media:SoundCodec"
     ],
-    "offset": 89094,
+    "offset": 89900,
     "length": 287
   },
   {
@@ -1316,7 +1316,7 @@
     "defs": [
       "flash.media:SoundLoaderContext"
     ],
-    "offset": 89381,
+    "offset": 90187,
     "length": 261
   },
   {
@@ -1324,7 +1324,7 @@
     "defs": [
       "flash.media:SoundMixer"
     ],
-    "offset": 89642,
+    "offset": 90448,
     "length": 513
   },
   {
@@ -1332,7 +1332,7 @@
     "defs": [
       "flash.media:SoundTransform"
     ],
-    "offset": 90155,
+    "offset": 90961,
     "length": 422
   },
   {
@@ -1340,7 +1340,7 @@
     "defs": [
       "flash.media:StageVideo"
     ],
-    "offset": 90577,
+    "offset": 91383,
     "length": 570
   },
   {
@@ -1348,7 +1348,7 @@
     "defs": [
       "flash.media:StageVideoAvailability"
     ],
-    "offset": 91147,
+    "offset": 91953,
     "length": 271
   },
   {
@@ -1356,7 +1356,7 @@
     "defs": [
       "flash.media:Video"
     ],
-    "offset": 91418,
+    "offset": 92224,
     "length": 494
   },
   {
@@ -1364,7 +1364,7 @@
     "defs": [
       "flash.media:VideoCodec"
     ],
-    "offset": 91912,
+    "offset": 92718,
     "length": 256
   },
   {
@@ -1372,7 +1372,7 @@
     "defs": [
       "flash.media:VideoStatus"
     ],
-    "offset": 92168,
+    "offset": 92974,
     "length": 286
   },
   {
@@ -1380,7 +1380,7 @@
     "defs": [
       "flash.media:VideoStreamSettings"
     ],
-    "offset": 92454,
+    "offset": 93260,
     "length": 651
   },
   {
@@ -1388,7 +1388,7 @@
     "defs": [
       "flash.profiler:Telemetry"
     ],
-    "offset": 93105,
+    "offset": 93911,
     "length": 422
   },
   {
@@ -1396,7 +1396,7 @@
     "defs": [
       "flash.printing:PrintJob"
     ],
-    "offset": 93527,
+    "offset": 94333,
     "length": 711
   },
   {
@@ -1404,7 +1404,7 @@
     "defs": [
       "flash.printing:PrintJobOptions"
     ],
-    "offset": 94238,
+    "offset": 95044,
     "length": 216
   },
   {
@@ -1412,7 +1412,7 @@
     "defs": [
       "flash.printing:PrintJobOrientation"
     ],
-    "offset": 94454,
+    "offset": 95260,
     "length": 265
   },
   {
@@ -1420,7 +1420,7 @@
     "defs": [
       "flash.security:CertificateStatus"
     ],
-    "offset": 94719,
+    "offset": 95525,
     "length": 533
   },
   {
@@ -1428,7 +1428,7 @@
     "defs": [
       "flash.security:X500DistinguishedName"
     ],
-    "offset": 95252,
+    "offset": 96058,
     "length": 427
   },
   {
@@ -1436,7 +1436,7 @@
     "defs": [
       "flash.security:X509Certificate"
     ],
-    "offset": 95679,
+    "offset": 96485,
     "length": 635
   },
   {
@@ -1444,7 +1444,7 @@
     "defs": [
       "flash.sampler:ClassFactory"
     ],
-    "offset": 96314,
+    "offset": 97120,
     "length": 285
   },
   {
@@ -1452,7 +1452,7 @@
     "defs": [
       "flash.sampler:DeleteObjectSample"
     ],
-    "offset": 96599,
+    "offset": 97405,
     "length": 233
   },
   {
@@ -1460,7 +1460,7 @@
     "defs": [
       "flash.sampler:NewObjectSample"
     ],
-    "offset": 96832,
+    "offset": 97638,
     "length": 308
   },
   {
@@ -1468,7 +1468,7 @@
     "defs": [
       "flash.sampler:Sample"
     ],
-    "offset": 97140,
+    "offset": 97946,
     "length": 205
   },
   {
@@ -1476,7 +1476,7 @@
     "defs": [
       "flash.sampler:StackFrame"
     ],
-    "offset": 97345,
+    "offset": 98151,
     "length": 310
   },
   {
@@ -1484,7 +1484,7 @@
     "defs": [
       "flash.sampler:getSize"
     ],
-    "offset": 97655,
+    "offset": 98461,
     "length": 94
   },
   {
@@ -1492,7 +1492,7 @@
     "defs": [
       "flash.system:ApplicationDomain"
     ],
-    "offset": 97749,
+    "offset": 98555,
     "length": 498
   },
   {
@@ -1500,7 +1500,7 @@
     "defs": [
       "flash.system:ApplicationInstaller"
     ],
-    "offset": 98247,
+    "offset": 99053,
     "length": 426
   },
   {
@@ -1508,7 +1508,7 @@
     "defs": [
       "flash.system:AuthorizedFeatures"
     ],
-    "offset": 98673,
+    "offset": 99479,
     "length": 456
   },
   {
@@ -1516,7 +1516,7 @@
     "defs": [
       "flash.system:AuthorizedFeaturesLoader"
     ],
-    "offset": 99129,
+    "offset": 99935,
     "length": 398
   },
   {
@@ -1524,7 +1524,7 @@
     "defs": [
       "flash.system:Capabilities"
     ],
-    "offset": 99527,
+    "offset": 100333,
     "length": 1133
   },
   {
@@ -1532,7 +1532,7 @@
     "defs": [
       "flash.system:DomainMemoryWithStage3D"
     ],
-    "offset": 100660,
+    "offset": 101466,
     "length": 191
   },
   {
@@ -1541,7 +1541,7 @@
       "flash.system:FSCommand",
       "flash.system:fscommand"
     ],
-    "offset": 100851,
+    "offset": 101657,
     "length": 95
   },
   {
@@ -1549,7 +1549,7 @@
     "defs": [
       "flash.system:ImageDecodingPolicy"
     ],
-    "offset": 100946,
+    "offset": 101752,
     "length": 257
   },
   {
@@ -1557,7 +1557,7 @@
     "defs": [
       "flash.system:IME"
     ],
-    "offset": 101203,
+    "offset": 102009,
     "length": 469
   },
   {
@@ -1565,7 +1565,7 @@
     "defs": [
       "flash.system:IMEConversionMode"
     ],
-    "offset": 101672,
+    "offset": 102478,
     "length": 432
   },
   {
@@ -1573,7 +1573,7 @@
     "defs": [
       "flash.system:JPEGLoaderContext"
     ],
-    "offset": 102104,
+    "offset": 102910,
     "length": 309
   },
   {
@@ -1581,7 +1581,7 @@
     "defs": [
       "flash.system:LoaderContext"
     ],
-    "offset": 102413,
+    "offset": 103219,
     "length": 480
   },
   {
@@ -1589,7 +1589,7 @@
     "defs": [
       "flash.system:MessageChannel"
     ],
-    "offset": 102893,
+    "offset": 103699,
     "length": 584
   },
   {
@@ -1597,7 +1597,7 @@
     "defs": [
       "flash.system:MessageChannelState"
     ],
-    "offset": 103477,
+    "offset": 104283,
     "length": 278
   },
   {
@@ -1605,7 +1605,7 @@
     "defs": [
       "flash.system:Security"
     ],
-    "offset": 103755,
+    "offset": 104561,
     "length": 773
   },
   {
@@ -1613,7 +1613,7 @@
     "defs": [
       "flash.system:SecurityDomain"
     ],
-    "offset": 104528,
+    "offset": 105334,
     "length": 221
   },
   {
@@ -1621,7 +1621,7 @@
     "defs": [
       "flash.system:SecurityPanel"
     ],
-    "offset": 104749,
+    "offset": 105555,
     "length": 430
   },
   {
@@ -1629,7 +1629,7 @@
     "defs": [
       "flash.system:System"
     ],
-    "offset": 105179,
+    "offset": 105985,
     "length": 602
   },
   {
@@ -1637,7 +1637,7 @@
     "defs": [
       "flash.system:SystemUpdater"
     ],
-    "offset": 105781,
+    "offset": 106587,
     "length": 322
   },
   {
@@ -1645,7 +1645,7 @@
     "defs": [
       "flash.system:SystemUpdaterType"
     ],
-    "offset": 106103,
+    "offset": 106909,
     "length": 241
   },
   {
@@ -1653,7 +1653,7 @@
     "defs": [
       "flash.system:TouchscreenType"
     ],
-    "offset": 106344,
+    "offset": 107150,
     "length": 268
   },
   {
@@ -1661,7 +1661,7 @@
     "defs": [
       "flash.trace:Trace"
     ],
-    "offset": 106612,
+    "offset": 107418,
     "length": 488
   },
   {
@@ -1669,7 +1669,7 @@
     "defs": [
       "flash.ui:ContextMenu"
     ],
-    "offset": 107100,
+    "offset": 107906,
     "length": 636
   },
   {
@@ -1677,7 +1677,7 @@
     "defs": [
       "flash.ui:ContextMenuBuiltInItems"
     ],
-    "offset": 107736,
+    "offset": 108542,
     "length": 467
   },
   {
@@ -1685,7 +1685,7 @@
     "defs": [
       "flash.ui:ContextMenuClipboardItems"
     ],
-    "offset": 108203,
+    "offset": 109009,
     "length": 380
   },
   {
@@ -1693,7 +1693,7 @@
     "defs": [
       "flash.ui:ContextMenuItem"
     ],
-    "offset": 108583,
+    "offset": 109389,
     "length": 458
   },
   {
@@ -1701,7 +1701,7 @@
     "defs": [
       "flash.ui:GameInput"
     ],
-    "offset": 109041,
+    "offset": 109847,
     "length": 333
   },
   {
@@ -1709,7 +1709,7 @@
     "defs": [
       "flash.ui:GameInputControl"
     ],
-    "offset": 109374,
+    "offset": 110180,
     "length": 458
   },
   {
@@ -1717,7 +1717,7 @@
     "defs": [
       "flash.ui:GameInputControlType"
     ],
-    "offset": 109832,
+    "offset": 110638,
     "length": 389
   },
   {
@@ -1725,7 +1725,7 @@
     "defs": [
       "flash.ui:GameInputDevice"
     ],
-    "offset": 110221,
+    "offset": 111027,
     "length": 623
   },
   {
@@ -1733,7 +1733,7 @@
     "defs": [
       "flash.ui:GameInputFinger"
     ],
-    "offset": 110844,
+    "offset": 111650,
     "length": 291
   },
   {
@@ -1741,7 +1741,7 @@
     "defs": [
       "flash.ui:GameInputHand"
     ],
-    "offset": 111135,
+    "offset": 111941,
     "length": 256
   },
   {
@@ -1749,7 +1749,7 @@
     "defs": [
       "flash.ui:Keyboard"
     ],
-    "offset": 111391,
+    "offset": 112197,
     "length": 9336
   },
   {
@@ -1757,7 +1757,7 @@
     "defs": [
       "flash.ui:KeyboardType"
     ],
-    "offset": 120727,
+    "offset": 121533,
     "length": 266
   },
   {
@@ -1765,7 +1765,7 @@
     "defs": [
       "flash.ui:KeyLocation"
     ],
-    "offset": 120993,
+    "offset": 121799,
     "length": 273
   },
   {
@@ -1773,7 +1773,7 @@
     "defs": [
       "flash.ui:Mouse"
     ],
-    "offset": 121266,
+    "offset": 122072,
     "length": 383
   },
   {
@@ -1781,7 +1781,7 @@
     "defs": [
       "flash.ui:MouseCursor"
     ],
-    "offset": 121649,
+    "offset": 122455,
     "length": 302
   },
   {
@@ -1789,7 +1789,7 @@
     "defs": [
       "flash.ui:MouseCursorData"
     ],
-    "offset": 121951,
+    "offset": 122757,
     "length": 352
   },
   {
@@ -1797,7 +1797,7 @@
     "defs": [
       "flash.ui:Multitouch"
     ],
-    "offset": 122303,
+    "offset": 123109,
     "length": 435
   },
   {
@@ -1805,7 +1805,7 @@
     "defs": [
       "flash.ui:MultitouchInputMode"
     ],
-    "offset": 122738,
+    "offset": 123544,
     "length": 279
   },
   {
@@ -1813,7 +1813,7 @@
     "defs": [
       "flash.sensors:Accelerometer"
     ],
-    "offset": 123017,
+    "offset": 123823,
     "length": 357
   },
   {
@@ -1821,7 +1821,7 @@
     "defs": [
       "flash.sensors:Geolocation"
     ],
-    "offset": 123374,
+    "offset": 124180,
     "length": 351
   },
   {
@@ -1829,7 +1829,7 @@
     "defs": [
       "flash.display3D:Context3D"
     ],
-    "offset": 123725,
+    "offset": 124531,
     "length": 6894
   },
   {
@@ -1837,7 +1837,7 @@
     "defs": [
       "flash.display3D:Context3DBlendFactor"
     ],
-    "offset": 130619,
+    "offset": 131425,
     "length": 1089
   },
   {
@@ -1845,7 +1845,7 @@
     "defs": [
       "flash.display3D:Context3DClearMask"
     ],
-    "offset": 131708,
+    "offset": 132514,
     "length": 600
   },
   {
@@ -1853,7 +1853,7 @@
     "defs": [
       "flash.display3D:Context3DProfile"
     ],
-    "offset": 132308,
+    "offset": 133114,
     "length": 833
   },
   {
@@ -1861,7 +1861,7 @@
     "defs": [
       "flash.display3D:Context3DProgramType"
     ],
-    "offset": 133141,
+    "offset": 133947,
     "length": 532
   },
   {
@@ -1869,7 +1869,7 @@
     "defs": [
       "flash.display3D:Context3DRenderMode"
     ],
-    "offset": 133673,
+    "offset": 134479,
     "length": 523
   },
   {
@@ -1877,7 +1877,7 @@
     "defs": [
       "flash.display3D:Context3DCompareMode"
     ],
-    "offset": 134196,
+    "offset": 135002,
     "length": 815
   },
   {
@@ -1885,7 +1885,7 @@
     "defs": [
       "flash.display3D:Context3DStencilAction"
     ],
-    "offset": 135011,
+    "offset": 135817,
     "length": 884
   },
   {
@@ -1893,7 +1893,7 @@
     "defs": [
       "flash.display3D:Context3DTextureFormat"
     ],
-    "offset": 135895,
+    "offset": 136701,
     "length": 817
   },
   {
@@ -1901,7 +1901,7 @@
     "defs": [
       "flash.display3D:Context3DTriangleFace"
     ],
-    "offset": 136712,
+    "offset": 137518,
     "length": 630
   },
   {
@@ -1909,7 +1909,7 @@
     "defs": [
       "flash.display3D:Context3DVertexBufferFormat"
     ],
-    "offset": 137342,
+    "offset": 138148,
     "length": 713
   },
   {
@@ -1917,7 +1917,7 @@
     "defs": [
       "flash.display3D:IndexBuffer3D"
     ],
-    "offset": 138055,
+    "offset": 138861,
     "length": 909
   },
   {
@@ -1925,7 +1925,7 @@
     "defs": [
       "flash.display3D:Program3D"
     ],
-    "offset": 138964,
+    "offset": 139770,
     "length": 694
   },
   {
@@ -1933,7 +1933,7 @@
     "defs": [
       "flash.display3D:VertexBuffer3D"
     ],
-    "offset": 139658,
+    "offset": 140464,
     "length": 928
   },
   {
@@ -1941,7 +1941,7 @@
     "defs": [
       "flash.display3D.textures:CubeTexture"
     ],
-    "offset": 140586,
+    "offset": 141392,
     "length": 1104
   },
   {
@@ -1949,7 +1949,7 @@
     "defs": [
       "flash.display3D.textures:Texture"
     ],
-    "offset": 141690,
+    "offset": 142496,
     "length": 1051
   },
   {
@@ -1957,7 +1957,7 @@
     "defs": [
       "flash.display3D.textures:TextureBase"
     ],
-    "offset": 142741,
+    "offset": 143547,
     "length": 610
   },
   {
@@ -1965,7 +1965,7 @@
     "defs": [
       "flash.net:DynamicPropertyOutput"
     ],
-    "offset": 143351,
+    "offset": 144157,
     "length": 308
   },
   {
@@ -1973,7 +1973,7 @@
     "defs": [
       "flash.net:FileFilter"
     ],
-    "offset": 143659,
+    "offset": 144465,
     "length": 318
   },
   {
@@ -1981,7 +1981,7 @@
     "defs": [
       "flash.net:FileReference"
     ],
-    "offset": 143977,
+    "offset": 144783,
     "length": 666
   },
   {
@@ -1989,7 +1989,7 @@
     "defs": [
       "flash.net:FileReferenceList"
     ],
-    "offset": 144643,
+    "offset": 145449,
     "length": 315
   },
   {
@@ -1997,7 +1997,7 @@
     "defs": [
       "flash.net:GroupSpecifier"
     ],
-    "offset": 144958,
+    "offset": 145764,
     "length": 1492
   },
   {
@@ -2005,7 +2005,7 @@
     "defs": [
       "flash.net:IDynamicPropertyOutput"
     ],
-    "offset": 146450,
+    "offset": 147256,
     "length": 197
   },
   {
@@ -2013,7 +2013,7 @@
     "defs": [
       "flash.net:IDynamicPropertyWriter"
     ],
-    "offset": 146647,
+    "offset": 147453,
     "length": 225
   },
   {
@@ -2021,7 +2021,7 @@
     "defs": [
       "flash.net:LocalConnection"
     ],
-    "offset": 146872,
+    "offset": 147678,
     "length": 469
   },
   {
@@ -2029,7 +2029,7 @@
     "defs": [
       "flash.net:NetConnection"
     ],
-    "offset": 147341,
+    "offset": 148147,
     "length": 759
   },
   {
@@ -2037,7 +2037,7 @@
     "defs": [
       "flash.net:NetGroup"
     ],
-    "offset": 148100,
+    "offset": 148906,
     "length": 1299
   },
   {
@@ -2045,7 +2045,7 @@
     "defs": [
       "flash.net:NetGroupInfo"
     ],
-    "offset": 149399,
+    "offset": 150205,
     "length": 768
   },
   {
@@ -2053,7 +2053,7 @@
     "defs": [
       "flash.net:NetGroupReceiveMode"
     ],
-    "offset": 150167,
+    "offset": 150973,
     "length": 245
   },
   {
@@ -2061,7 +2061,7 @@
     "defs": [
       "flash.net:NetGroupReplicationStrategy"
     ],
-    "offset": 150412,
+    "offset": 151218,
     "length": 283
   },
   {
@@ -2069,7 +2069,7 @@
     "defs": [
       "flash.net:NetGroupSendMode"
     ],
-    "offset": 150695,
+    "offset": 151501,
     "length": 273
   },
   {
@@ -2077,7 +2077,7 @@
     "defs": [
       "flash.net:NetGroupSendResult"
     ],
-    "offset": 150968,
+    "offset": 151774,
     "length": 270
   },
   {
@@ -2085,7 +2085,7 @@
     "defs": [
       "flash.net:NetMonitor"
     ],
-    "offset": 151238,
+    "offset": 152044,
     "length": 279
   },
   {
@@ -2093,7 +2093,7 @@
     "defs": [
       "flash.net:NetStream"
     ],
-    "offset": 151517,
+    "offset": 152323,
     "length": 3025
   },
   {
@@ -2101,7 +2101,7 @@
     "defs": [
       "flash.net:NetStreamAppendBytesAction"
     ],
-    "offset": 154542,
+    "offset": 155348,
     "length": 315
   },
   {
@@ -2109,7 +2109,7 @@
     "defs": [
       "flash.net:NetStreamMulticastInfo"
     ],
-    "offset": 154857,
+    "offset": 155663,
     "length": 2712
   },
   {
@@ -2117,7 +2117,7 @@
     "defs": [
       "flash.net:NetStreamInfo"
     ],
-    "offset": 157569,
+    "offset": 158375,
     "length": 1958
   },
   {
@@ -2125,7 +2125,7 @@
     "defs": [
       "flash.net:NetStreamPlayOptions"
     ],
-    "offset": 159527,
+    "offset": 160333,
     "length": 355
   },
   {
@@ -2133,7 +2133,7 @@
     "defs": [
       "flash.net:NetStreamPlayTransitions"
     ],
-    "offset": 159882,
+    "offset": 160688,
     "length": 406
   },
   {
@@ -2141,7 +2141,7 @@
     "defs": [
       "flash.net:ObjectEncoding"
     ],
-    "offset": 160288,
+    "offset": 161094,
     "length": 345
   },
   {
@@ -2149,7 +2149,7 @@
     "defs": [
       "flash.net:Responder"
     ],
-    "offset": 160633,
+    "offset": 161439,
     "length": 239
   },
   {
@@ -2157,7 +2157,7 @@
     "defs": [
       "flash.net:SecureSocket"
     ],
-    "offset": 160872,
+    "offset": 161678,
     "length": 566
   },
   {
@@ -2165,7 +2165,7 @@
     "defs": [
       "flash.net:SharedObject"
     ],
-    "offset": 161438,
+    "offset": 162244,
     "length": 699
   },
   {
@@ -2173,7 +2173,7 @@
     "defs": [
       "flash.net:SharedObjectFlushStatus"
     ],
-    "offset": 162137,
+    "offset": 162943,
     "length": 257
   },
   {
@@ -2181,7 +2181,7 @@
     "defs": [
       "flash.net:URLLoader"
     ],
-    "offset": 162394,
+    "offset": 163200,
     "length": 435
   },
   {
@@ -2189,7 +2189,7 @@
     "defs": [
       "flash.net:Socket"
     ],
-    "offset": 162829,
+    "offset": 163635,
     "length": 1282
   },
   {
@@ -2197,7 +2197,7 @@
     "defs": [
       "flash.net:URLLoaderDataFormat"
     ],
-    "offset": 164111,
+    "offset": 164917,
     "length": 276
   },
   {
@@ -2205,7 +2205,7 @@
     "defs": [
       "flash.net:URLRequest"
     ],
-    "offset": 164387,
+    "offset": 165193,
     "length": 379
   },
   {
@@ -2213,7 +2213,7 @@
     "defs": [
       "flash.net:URLRequestHeader"
     ],
-    "offset": 164766,
+    "offset": 165572,
     "length": 223
   },
   {
@@ -2221,7 +2221,7 @@
     "defs": [
       "flash.net:URLStream"
     ],
-    "offset": 164989,
+    "offset": 165795,
     "length": 894
   },
   {
@@ -2229,7 +2229,7 @@
     "defs": [
       "flash.net:URLRequestMethod"
     ],
-    "offset": 165883,
+    "offset": 166689,
     "length": 304
   },
   {
@@ -2237,7 +2237,7 @@
     "defs": [
       "flash.net:URLVariables"
     ],
-    "offset": 166187,
+    "offset": 166993,
     "length": 245
   },
   {
@@ -2245,7 +2245,7 @@
     "defs": [
       "flash.net:XMLSocket"
     ],
-    "offset": 166432,
+    "offset": 167238,
     "length": 480
   },
   {
@@ -2253,7 +2253,7 @@
     "defs": [
       "flash.text:AntiAliasType"
     ],
-    "offset": 166912,
+    "offset": 167718,
     "length": 239
   },
   {
@@ -2261,7 +2261,7 @@
     "defs": [
       "flash.text:CSMSettings"
     ],
-    "offset": 167151,
+    "offset": 167957,
     "length": 248
   },
   {
@@ -2269,7 +2269,7 @@
     "defs": [
       "flash.text:Font"
     ],
-    "offset": 167399,
+    "offset": 168205,
     "length": 361
   },
   {
@@ -2277,7 +2277,7 @@
     "defs": [
       "flash.text:FontStyle"
     ],
-    "offset": 167760,
+    "offset": 168566,
     "length": 292
   },
   {
@@ -2285,7 +2285,7 @@
     "defs": [
       "flash.text:FontType"
     ],
-    "offset": 168052,
+    "offset": 168858,
     "length": 269
   },
   {
@@ -2293,7 +2293,7 @@
     "defs": [
       "flash.text:GridFitType"
     ],
-    "offset": 168321,
+    "offset": 169127,
     "length": 258
   },
   {
@@ -2301,7 +2301,7 @@
     "defs": [
       "flash.text:StaticText"
     ],
-    "offset": 168579,
+    "offset": 169385,
     "length": 299
   },
   {
@@ -2309,7 +2309,7 @@
     "defs": [
       "flash.text:StyleSheet"
     ],
-    "offset": 168878,
+    "offset": 169684,
     "length": 386
   },
   {
@@ -2317,7 +2317,7 @@
     "defs": [
       "flash.text:TextColorType"
     ],
-    "offset": 169264,
+    "offset": 170070,
     "length": 241
   },
   {
@@ -2325,7 +2325,7 @@
     "defs": [
       "flash.text:TextDisplayMode"
     ],
-    "offset": 169505,
+    "offset": 170311,
     "length": 258
   },
   {
@@ -2333,7 +2333,7 @@
     "defs": [
       "flash.text:TextField"
     ],
-    "offset": 169763,
+    "offset": 170569,
     "length": 2296
   },
   {
@@ -2341,7 +2341,7 @@
     "defs": [
       "flash.text:TextFieldAutoSize"
     ],
-    "offset": 172059,
+    "offset": 172865,
     "length": 291
   },
   {
@@ -2349,7 +2349,7 @@
     "defs": [
       "flash.text:TextFieldType"
     ],
-    "offset": 172350,
+    "offset": 173156,
     "length": 235
   },
   {
@@ -2357,7 +2357,7 @@
     "defs": [
       "flash.text:TextFormat"
     ],
-    "offset": 172585,
+    "offset": 173391,
     "length": 778
   },
   {
@@ -2365,7 +2365,7 @@
     "defs": [
       "flash.text:TextFormatAlign"
     ],
-    "offset": 173363,
+    "offset": 174169,
     "length": 343
   },
   {
@@ -2373,7 +2373,7 @@
     "defs": [
       "flash.text:TextFormatDisplay"
     ],
-    "offset": 173706,
+    "offset": 174512,
     "length": 241
   },
   {
@@ -2381,7 +2381,7 @@
     "defs": [
       "flash.text:TextInteractionMode"
     ],
-    "offset": 173947,
+    "offset": 174753,
     "length": 253
   },
   {
@@ -2389,7 +2389,7 @@
     "defs": [
       "flash.text:TextLineMetrics"
     ],
-    "offset": 174200,
+    "offset": 175006,
     "length": 300
   },
   {
@@ -2397,7 +2397,7 @@
     "defs": [
       "flash.text:TextRenderer"
     ],
-    "offset": 174500,
+    "offset": 175306,
     "length": 373
   },
   {
@@ -2405,7 +2405,7 @@
     "defs": [
       "flash.text:TextRun"
     ],
-    "offset": 174873,
+    "offset": 175679,
     "length": 294
   },
   {
@@ -2413,7 +2413,7 @@
     "defs": [
       "flash.text:TextSnapshot"
     ],
-    "offset": 175167,
+    "offset": 175973,
     "length": 513
   },
   {
@@ -2421,7 +2421,7 @@
     "defs": [
       "flash.text.engine:BreakOpportunity"
     ],
-    "offset": 175680,
+    "offset": 176486,
     "length": 293
   },
   {
@@ -2429,7 +2429,7 @@
     "defs": [
       "flash.text.engine:CFFHinting"
     ],
-    "offset": 175973,
+    "offset": 176779,
     "length": 256
   },
   {
@@ -2437,7 +2437,7 @@
     "defs": [
       "flash.text.engine:ContentElement"
     ],
-    "offset": 176229,
+    "offset": 177035,
     "length": 624
   },
   {
@@ -2445,7 +2445,7 @@
     "defs": [
       "flash.text.engine:DigitCase"
     ],
-    "offset": 176853,
+    "offset": 177659,
     "length": 277
   },
   {
@@ -2453,7 +2453,7 @@
     "defs": [
       "flash.text.engine:DigitWidth"
     ],
-    "offset": 177130,
+    "offset": 177936,
     "length": 288
   },
   {
@@ -2461,7 +2461,7 @@
     "defs": [
       "flash.text.engine:EastAsianJustifier"
     ],
-    "offset": 177418,
+    "offset": 178224,
     "length": 495
   },
   {
@@ -2469,7 +2469,7 @@
     "defs": [
       "flash.text.engine:ElementFormat"
     ],
-    "offset": 177913,
+    "offset": 178719,
     "length": 1204
   },
   {
@@ -2477,7 +2477,7 @@
     "defs": [
       "flash.text.engine:FontDescription"
     ],
-    "offset": 179117,
+    "offset": 179923,
     "length": 672
   },
   {
@@ -2485,7 +2485,7 @@
     "defs": [
       "flash.text.engine:FontLookup"
     ],
-    "offset": 179789,
+    "offset": 180595,
     "length": 254
   },
   {
@@ -2493,7 +2493,7 @@
     "defs": [
       "flash.text.engine:FontMetrics"
     ],
-    "offset": 180043,
+    "offset": 180849,
     "length": 512
   },
   {
@@ -2501,7 +2501,7 @@
     "defs": [
       "flash.text.engine:FontPosture"
     ],
-    "offset": 180555,
+    "offset": 181361,
     "length": 245
   },
   {
@@ -2509,7 +2509,7 @@
     "defs": [
       "flash.text.engine:FontWeight"
     ],
-    "offset": 180800,
+    "offset": 181606,
     "length": 239
   },
   {
@@ -2517,7 +2517,7 @@
     "defs": [
       "flash.text.engine:GraphicElement"
     ],
-    "offset": 181039,
+    "offset": 181845,
     "length": 497
   },
   {
@@ -2525,7 +2525,7 @@
     "defs": [
       "flash.text.engine:GroupElement"
     ],
-    "offset": 181536,
+    "offset": 182342,
     "length": 714
   },
   {
@@ -2533,7 +2533,7 @@
     "defs": [
       "flash.text.engine:JustificationStyle"
     ],
-    "offset": 182250,
+    "offset": 183056,
     "length": 356
   },
   {
@@ -2541,7 +2541,7 @@
     "defs": [
       "flash.text.engine:Kerning"
     ],
-    "offset": 182606,
+    "offset": 183412,
     "length": 248
   },
   {
@@ -2549,7 +2549,7 @@
     "defs": [
       "flash.text.engine:LigatureLevel"
     ],
-    "offset": 182854,
+    "offset": 183660,
     "length": 338
   },
   {
@@ -2557,7 +2557,7 @@
     "defs": [
       "flash.text.engine:LineJustification"
     ],
-    "offset": 183192,
+    "offset": 183998,
     "length": 388
   },
   {
@@ -2565,7 +2565,7 @@
     "defs": [
       "flash.text.engine:RenderingMode"
     ],
-    "offset": 183580,
+    "offset": 184386,
     "length": 243
   },
   {
@@ -2573,7 +2573,7 @@
     "defs": [
       "flash.text.engine:SpaceJustifier"
     ],
-    "offset": 183823,
+    "offset": 184629,
     "length": 527
   },
   {
@@ -2581,7 +2581,7 @@
     "defs": [
       "flash.text.engine:TabAlignment"
     ],
-    "offset": 184350,
+    "offset": 185156,
     "length": 299
   },
   {
@@ -2589,7 +2589,7 @@
     "defs": [
       "flash.text.engine:TabStop"
     ],
-    "offset": 184649,
+    "offset": 185455,
     "length": 357
   },
   {
@@ -2597,7 +2597,7 @@
     "defs": [
       "flash.text.engine:TextBaseline"
     ],
-    "offset": 185006,
+    "offset": 185812,
     "length": 483
   },
   {
@@ -2605,7 +2605,7 @@
     "defs": [
       "flash.text.engine:TextBlock"
     ],
-    "offset": 185489,
+    "offset": 186295,
     "length": 2184
   },
   {
@@ -2613,7 +2613,7 @@
     "defs": [
       "flash.text.engine:TextElement"
     ],
-    "offset": 187673,
+    "offset": 188479,
     "length": 383
   },
   {
@@ -2621,7 +2621,7 @@
     "defs": [
       "flash.text.engine:TextJustifier"
     ],
-    "offset": 188056,
+    "offset": 188862,
     "length": 774
   },
   {
@@ -2629,7 +2629,7 @@
     "defs": [
       "flash.text.engine:TextLine"
     ],
-    "offset": 188830,
+    "offset": 189636,
     "length": 2027
   },
   {
@@ -2637,7 +2637,7 @@
     "defs": [
       "flash.text.engine:TextLineCreationResult"
     ],
-    "offset": 190857,
+    "offset": 191663,
     "length": 360
   },
   {
@@ -2645,7 +2645,7 @@
     "defs": [
       "flash.text.engine:TextLineMirrorRegion"
     ],
-    "offset": 191217,
+    "offset": 192023,
     "length": 451
   },
   {
@@ -2653,7 +2653,7 @@
     "defs": [
       "flash.text.engine:TextLineValidity"
     ],
-    "offset": 191668,
+    "offset": 192474,
     "length": 332
   },
   {
@@ -2661,7 +2661,7 @@
     "defs": [
       "flash.text.engine:TextRotation"
     ],
-    "offset": 192000,
+    "offset": 192806,
     "length": 352
   },
   {
@@ -2669,7 +2669,7 @@
     "defs": [
       "flash.text.engine:TypographicCase"
     ],
-    "offset": 192352,
+    "offset": 193158,
     "length": 436
   },
   {
@@ -2677,7 +2677,7 @@
     "defs": [
       "flash.text.ime:CompositionAttributeRange"
     ],
-    "offset": 192788,
+    "offset": 193594,
     "length": 315
   },
   {
@@ -2685,7 +2685,7 @@
     "defs": [
       "flash.text.ime:IIMEClient"
     ],
-    "offset": 193103,
+    "offset": 193909,
     "length": 525
   },
   {
@@ -2696,7 +2696,7 @@
       "flash.net:registerClassAlias",
       "flash.net:getClassByAlias"
     ],
-    "offset": 193628,
+    "offset": 194434,
     "length": 343
   },
   {
@@ -2711,7 +2711,7 @@
       "flash.utils:escapeMultiByte",
       "flash.utils:unescapeMultiByte"
     ],
-    "offset": 193971,
+    "offset": 194777,
     "length": 545
   },
   {
@@ -2719,7 +2719,7 @@
     "defs": [
       "flash.utils:Endian"
     ],
-    "offset": 194516,
+    "offset": 195322,
     "length": 243
   },
   {
@@ -2727,7 +2727,7 @@
     "defs": [
       "flash.utils:IExternalizable"
     ],
-    "offset": 194759,
+    "offset": 195565,
     "length": 223
   },
   {
@@ -2735,7 +2735,7 @@
     "defs": [
       "flash.utils:Timer"
     ],
-    "offset": 194982,
+    "offset": 195788,
     "length": 400
   },
   {
@@ -2747,7 +2747,7 @@
       "flash.utils:clearInterval",
       "flash.utils:clearTimeout"
     ],
-    "offset": 195382,
+    "offset": 196188,
     "length": 995
   },
   {
@@ -2755,7 +2755,7 @@
     "defs": [
       "flash.display3D:Context3DBufferUsage"
     ],
-    "offset": 196377,
+    "offset": 197183,
     "length": 547
   },
   {
@@ -2763,7 +2763,7 @@
     "defs": [
       "flash.display3D:Context3DMipFilter"
     ],
-    "offset": 196924,
+    "offset": 197730,
     "length": 579
   },
   {
@@ -2771,7 +2771,7 @@
     "defs": [
       "flash.display3D:Context3DTextureFilter"
     ],
-    "offset": 197503,
+    "offset": 198309,
     "length": 799
   },
   {
@@ -2779,7 +2779,7 @@
     "defs": [
       "flash.display3D:Context3DWrapMode"
     ],
-    "offset": 198302,
+    "offset": 199108,
     "length": 652
   },
   {
@@ -2787,7 +2787,7 @@
     "defs": [
       "flash.display3D.textures:RectangleTexture"
     ],
-    "offset": 198954,
+    "offset": 199760,
     "length": 963
   },
   {
@@ -2795,7 +2795,7 @@
     "defs": [
       "flash.display3D.textures:VideoTexture"
     ],
-    "offset": 199917,
+    "offset": 200723,
     "length": 1127
   },
   {
@@ -2803,7 +2803,7 @@
     "defs": [
       "flash.display:GraphicsShaderFill"
     ],
-    "offset": 201044,
+    "offset": 201850,
     "length": 636
   },
   {
@@ -2811,7 +2811,7 @@
     "defs": [
       "flash.display:Shader"
     ],
-    "offset": 201680,
+    "offset": 202486,
     "length": 948
   },
   {
@@ -2819,7 +2819,7 @@
     "defs": [
       "flash.display:ShaderData"
     ],
-    "offset": 202628,
+    "offset": 203434,
     "length": 660
   },
   {
@@ -2827,7 +2827,7 @@
     "defs": [
       "flash.display:ShaderInput"
     ],
-    "offset": 203288,
+    "offset": 204094,
     "length": 1026
   },
   {
@@ -2835,7 +2835,7 @@
     "defs": [
       "flash.display:ShaderJob"
     ],
-    "offset": 204314,
+    "offset": 205120,
     "length": 1474
   },
   {
@@ -2843,7 +2843,7 @@
     "defs": [
       "flash.display:ShaderParameter"
     ],
-    "offset": 205788,
+    "offset": 206594,
     "length": 833
   },
   {
@@ -2851,7 +2851,7 @@
     "defs": [
       "flash.display:ShaderParameterType"
     ],
-    "offset": 206621,
+    "offset": 207427,
     "length": 1131
   },
   {
@@ -2859,7 +2859,7 @@
     "defs": [
       "flash.display:ShaderPrecision"
     ],
-    "offset": 207752,
+    "offset": 208558,
     "length": 490
   },
   {
@@ -2867,7 +2867,7 @@
     "defs": [
       "flash.events:ShaderEvent"
     ],
-    "offset": 208242,
+    "offset": 209048,
     "length": 1657
   },
   {
@@ -2875,7 +2875,7 @@
     "defs": [
       "flash.filters:ShaderFilter"
     ],
-    "offset": 209899,
+    "offset": 210705,
     "length": 1907
   }
 ]
